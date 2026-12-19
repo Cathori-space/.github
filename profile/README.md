@@ -29,4 +29,4 @@
 
 ## 📫 Contact
 
-- Team Email: dominanthat@gmail.com
+- Team representative email: dominanthat@gmail.com
