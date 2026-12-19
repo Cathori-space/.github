@@ -23,7 +23,7 @@
 
 | | Name | Role |
 |---|---|---|
-| <img src="https://github.com/tomass22.png" width="48"> | [이정훈](https://github.com/tomass22) | Team Lead · Full-stack |
+| <img src="https://github.com/tomass22.png" width="48"> | [이정훈](https://github.com/tomass22) | Team Lead · Product · Full-stack |
 | <img src="https://github.com/NiceLeeMan.png" width="48"> | [이기백](https://github.com/NiceLeeMan) | Full-stack |
 | <img src="https://github.com/shawn9272.png" width="48"> | [강인성](https://github.com/shawn9272) | Full-stack |
 
